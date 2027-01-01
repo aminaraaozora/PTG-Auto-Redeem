@@ -2955,5 +2955,27 @@
 "sem_hit": false,
 "sem_declared_none": true,
 "channel_avatar": "https://yt3.googleusercontent.com/7X1atgxpwS78elUDRzLo7W1n4ZwPBaH0s84701Ikjcs0VGwMJ71P6cBQHkIXrVCwqyktLMMHMA=s900-c-k-c0x00ffffff-no-rj"
+},
+"W9exKrIisJ8": {
+"video_id": "W9exKrIisJ8",
+"thumb": "https://i.ytimg.com/vi/W9exKrIisJ8/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCwAGtih5ZZbyNbf0tcpWY91rOIxg",
+"title": "PLAY TOGETHER VNG | CODE CHUNG ĐÓN ĐẦU NĂM 2027 ĐẦY RỰC RỠ CÙNG PLAY TOGETHER",
+"video_url": "https://www.youtube.com/watch?v=W9exKrIisJ8",
+"recipes_used": [],
+"reads": {
+"PT2027ISMINE": 10
+},
+"raw": " | PLAY TOGETHER VNG CÓ DỄ ĐÓN THÁNG 01/2027 PT2027ISMINE 2027 HAPPY NEW YEAR 2027 2027",
+"tried": [],
+"tries": 0,
+"alerts": 0,
+"done": "dup_with_text",
+"pinged": false,
+"gemini_done": true,
+"pending_since": null,
+"gemini_model": "gemini-3.6-flash",
+"sem_hit": true,
+"sem_declared_none": false,
+"channel_avatar": "https://yt3.googleusercontent.com/7X1atgxpwS78elUDRzLo7W1n4ZwPBaH0s84701Ikjcs0VGwMJ71P6cBQHkIXrVCwqyktLMMHMA=s900-c-k-c0x00ffffff-no-rj"
 }
 }
