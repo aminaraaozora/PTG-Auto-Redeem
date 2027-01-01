@@ -2977,5 +2977,25 @@
 "sem_hit": true,
 "sem_declared_none": false,
 "channel_avatar": "https://yt3.googleusercontent.com/7X1atgxpwS78elUDRzLo7W1n4ZwPBaH0s84701Ikjcs0VGwMJ71P6cBQHkIXrVCwqyktLMMHMA=s900-c-k-c0x00ffffff-no-rj"
+},
+"tRlPD14gdr4": {
+"video_id": "tRlPD14gdr4",
+"thumb": "https://i.ytimg.com/vi/tRlPD14gdr4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZLs3A9_HbDESyfxVuNFN-EiIBSA",
+"title": "PLAY TOGETHER VNG | ẤM ÁP GIỮA CÁI LẠNH BUỐT GIÁ - TRANG PHỤC ĐÀO RƯƠNG MỚI GẤU NGỰA",
+"video_url": "https://www.youtube.com/watch?v=tRlPD14gdr4",
+"recipes_used": [],
+"reads": {},
+"raw": " | PLAY TOGETHER VNG TRANG PHỤC ĐẢO RƯƠNG MỚI GẤU NGỰA",
+"tried": [],
+"tries": 0,
+"alerts": 0,
+"done": "no_keyword",
+"pinged": false,
+"gemini_done": true,
+"pending_since": null,
+"gemini_model": "gemini-3.6-flash",
+"sem_hit": false,
+"sem_declared_none": true,
+"channel_avatar": "https://yt3.googleusercontent.com/7X1atgxpwS78elUDRzLo7W1n4ZwPBaH0s84701Ikjcs0VGwMJ71P6cBQHkIXrVCwqyktLMMHMA=s900-c-k-c0x00ffffff-no-rj"
 }
 }
